@@ -1,0 +1,35 @@
+/**{
+    background-color: blueviolet;
+}
+*/
+body{
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(98, 238, 231);
+    padding: 10px 25px;
+    font-weight: 700;
+}
+
+.navigation li{
+display: inline;
+margin: 5px 20px;
+}
+
+.navigation a{
+    text-decoration: none;
+    color: #453b56;
+    transition: all 0.3ms ease;
+}
+
+.navigation a:hover{
+    color: beige;
+    background-color: rgb(190, 250, 247);
+}
+
